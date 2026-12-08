@@ -1,0 +1,6 @@
+.env
+atlas-credentials.env
+.venv/
+password_manager/
+.DS_Store
+.vscode/
